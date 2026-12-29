@@ -219,4 +219,5 @@ enum Opcode {
 	OPrefetch( r : Reg, field : Index<ObjField>, mode : Int );
 	OAsm( op : Int, value : Int, r : RegOpt );
 	OCatch( i : Index<Global> );
+	OStackAlloc( dst : Reg, i : Int, args : Array<Reg> ); // i : EnumConstruct or FunTable index depending on dst type, 0 otherwise
 }
